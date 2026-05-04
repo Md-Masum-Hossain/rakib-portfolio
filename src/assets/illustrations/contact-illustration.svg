@@ -1,0 +1,20 @@
+<svg width="900" height="720" viewBox="0 0 900 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g1" x1="100" y1="80" x2="800" y2="640" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F472B6" stop-opacity="0.92"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0.8"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="900" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#020617"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="720" rx="40" fill="url(#g2)"/>
+  <rect x="120" y="120" width="660" height="500" rx="34" fill="white" fill-opacity="0.05" stroke="white" stroke-opacity="0.1"/>
+  <rect x="170" y="170" width="560" height="54" rx="18" fill="url(#g1)" fill-opacity="0.18"/>
+  <rect x="170" y="252" width="560" height="68" rx="22" fill="white" fill-opacity="0.08"/>
+  <rect x="170" y="336" width="560" height="68" rx="22" fill="white" fill-opacity="0.08"/>
+  <rect x="170" y="420" width="360" height="110" rx="24" fill="white" fill-opacity="0.08"/>
+  <rect x="552" y="420" width="178" height="110" rx="24" fill="white" fill-opacity="0.08"/>
+  <text x="170" y="636" fill="#E2E8F0" font-family="Inter, Arial, sans-serif" font-size="38" font-weight="700">Let\'s Build Something Great</text>
+</svg>

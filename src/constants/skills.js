@@ -1,0 +1,78 @@
+export const skills = [
+  {
+    title: 'Frontend Development',
+    description: 'Core technologies I use to build responsive and polished interfaces.',
+    items: [
+      { label: 'HTML5', value: 95 },
+      { label: 'CSS3', value: 90 },
+      { label: 'JavaScript', value: 85 },
+      { label: 'React.js', value: 82 },
+      { label: 'Tailwind CSS', value: 88 },
+      { label: 'Bootstrap', value: 80 },
+      { label: 'Responsive Design', value: 90 },
+      { label: 'UI/UX Fundamentals', value: 75 },
+    ],
+  },
+  {
+    title: 'Programming Languages',
+    description: 'Languages that support my academic foundation and problem-solving practice.',
+    items: [
+      { label: 'C', value: 82 },
+      { label: 'C++', value: 78 },
+      { label: 'Java', value: 80 },
+      { label: 'Python', value: 75 },
+      { label: 'JavaScript', value: 85 },
+    ],
+  },
+  {
+    title: 'Computer Science Fundamentals',
+    description: 'Academic topics I study to build stronger engineering judgment.',
+    items: [
+      { label: 'Object-Oriented Programming', value: 82 },
+      { label: 'Data Structures', value: 78 },
+      { label: 'Algorithms', value: 75 },
+      { label: 'Database Management System', value: 76 },
+      { label: 'Operating System', value: 70 },
+      { label: 'Computer Networks', value: 68 },
+      { label: 'Software Engineering', value: 72 },
+      { label: 'Problem Solving', value: 80 },
+    ],
+  },
+  {
+    title: 'Backend & Database',
+    description: 'Practical full-stack basics that help me connect frontend work to real systems.',
+    items: [
+      { label: 'Node.js', value: 70 },
+      { label: 'Express.js', value: 68 },
+      { label: 'MongoDB', value: 72 },
+      { label: 'MySQL', value: 75 },
+      { label: 'Firebase', value: 70 },
+      { label: 'REST API', value: 74 },
+    ],
+  },
+  {
+    title: 'Tools & Platforms',
+    description: 'Everyday tools I use for development, debugging, and deployment.',
+    items: [
+      { label: 'Git', value: 82 },
+      { label: 'GitHub', value: 85 },
+      { label: 'VS Code', value: 90 },
+      { label: 'npm', value: 78 },
+      { label: 'Chrome DevTools', value: 80 },
+      { label: 'Figma', value: 70 },
+      { label: 'Netlify', value: 75 },
+      { label: 'Vercel', value: 75 },
+    ],
+  },
+  {
+    title: 'Soft Skills',
+    description: 'Professional habits that support collaboration and delivery.',
+    items: [
+      { label: 'Communication', value: 80 },
+      { label: 'Teamwork', value: 82 },
+      { label: 'Time Management', value: 78 },
+      { label: 'Leadership', value: 72 },
+      { label: 'Adaptability', value: 85 },
+    ],
+  },
+];
